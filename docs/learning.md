@@ -19,3 +19,5 @@ Use the language button on the desk to change the interface. The library also ha
 On Windows, paste `%LOCALAPPDATA%\Human Intelligence Engineering\Learning` into File Explorer. This folder contains your journal, imported packs and authoring drafts. To make a backup, close the app and copy the whole folder to a private location. To move to another PC, install the same or a newer version there, close it and copy the saved folder into the matching location. Back up any existing learning folder on the destination before replacing it.
 
 The app stores one learning history per Windows user. Different people who share the same Windows login share that history. API credentials are separate from the learning folder. The core lessons, progress, file import and help work offline.
+
+![Offline Help window in the Windows reader](images/help.png)
