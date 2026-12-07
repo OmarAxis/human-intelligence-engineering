@@ -1,0 +1,9 @@
+* text=auto
+*.png binary
+*.jpg binary
+*.ico binary
+*.dll binary
+*.hiepack binary
+*.wav binary
+*.docx binary
+*.pdf binary

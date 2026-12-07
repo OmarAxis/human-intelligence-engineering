@@ -1,0 +1,105 @@
+{
+  "format": "hie.interactive/1",
+  "id": "book-swap-en",
+  "edition": 1,
+  "language": "en",
+  "age": "9 to 12",
+  "domain": "Systems Sciences",
+  "title": "School Fair Book Swap",
+  "lessons": [
+    {
+      "id": "opening-day",
+      "title": "Open the book swap",
+      "objective": "Separate observations from predictions, assign helpers, and track the books available to swap.",
+      "activities": [
+        {
+          "id": "sort-notes",
+          "prompt": "The book swap team wrote three notes. Which describe something someone saw, and which predict what will happen?",
+          "rule": {
+            "kind": "sort",
+            "groups": [
+              {
+                "id": "observed",
+                "label": "Observation"
+              },
+              {
+                "id": "predicted",
+                "label": "Prediction"
+              }
+            ],
+            "items": [
+              {
+                "label": "I counted three books on the table.",
+                "group": "observed"
+              },
+              {
+                "label": "Two more books will arrive after lunch.",
+                "group": "predicted"
+              },
+              {
+                "label": "I saw a visitor leave with a book.",
+                "group": "observed"
+              }
+            ],
+            "retry": "Look at when each event happens. Has someone seen it yet?",
+            "success": "Counting and watching gave you two observations. The delivery after lunch is still a prediction."
+          }
+        },
+        {
+          "id": "place-helpers",
+          "prompt": "Four helpers are here. Put one at the welcome desk and one at the shelves. Stamping each book needs a pair of helpers working together.",
+          "rule": {
+            "kind": "allocate",
+            "unit": "Helpers",
+            "budget": 4,
+            "groups": [
+              {
+                "id": "welcome",
+                "label": "Welcome desk",
+                "target": 1
+              },
+              {
+                "id": "stamps",
+                "label": "Stamping table",
+                "target": 2
+              },
+              {
+                "id": "shelves",
+                "label": "Bookshelves",
+                "target": 1
+              }
+            ],
+            "retry": "Check both single-helper jobs, then count the pair at the stamping table.",
+            "success": "All four helpers have a job. The stamping pair can now work together."
+          }
+        },
+        {
+          "id": "count-books",
+          "prompt": "Three books are ready to swap. Predict how many will be left after the delivery and the visitors’ choices. Then run each step to check.",
+          "rule": {
+            "kind": "predict",
+            "unit": "Books",
+            "start": 3,
+            "steps": [
+              {
+                "label": "The delivery brings five books",
+                "change": 5
+              },
+              {
+                "label": "Visitors take four books",
+                "change": -4
+              }
+            ],
+            "options": [
+              3,
+              4,
+              8
+            ],
+            "retry": "After the delivery there were eight books. Look at what the visitors took before choosing again.",
+            "success": "The delivery raised the count from three to eight. Visitors took four, leaving four for the next group."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+/build/
+/release/
+__pycache__/
+*.pyc
+*.pending
+*.tmp
+*.user
+.vs/
+.env
+.env.*
+/Learning/
+/progress.xml*
+/author-draft.json

@@ -1,0 +1,105 @@
+{
+  "format": "hie.interactive/1",
+  "id": "ai-bb02d6f0a196c6e3ef657cef-en",
+  "edition": 2,
+  "language": "en",
+  "age": "13 to 15",
+  "domain": "Systems Sciences",
+  "title": "Balancing the bike-share docks",
+  "lessons": [
+    {
+      "id": "lesson",
+      "title": "Balancing the bike-share docks",
+      "objective": "Use observations to track the bikes on hand and reservations to decide where they are needed.",
+      "activities": [
+        {
+          "id": "sort",
+          "prompt": "Which reports record something that happened, and which predict what might happen?",
+          "rule": {
+            "kind": "sort",
+            "groups": [
+              {
+                "id": "observed",
+                "label": "Measured Observation"
+              },
+              {
+                "id": "forecast",
+                "label": "Forecast"
+              }
+            ],
+            "items": [
+              {
+                "label": "The counter recorded six bikes at 08:00.",
+                "group": "observed"
+              },
+              {
+                "label": "The team expects a rush after school.",
+                "group": "forecast"
+              },
+              {
+                "label": "A worker counted two returns.",
+                "group": "observed"
+              }
+            ],
+            "retry": "Look for the source of each report. Did someone count the bikes, or are they estimating what comes next?",
+            "success": "The counter and the worker recorded events. The after-school rush is still a forecast."
+          }
+        },
+        {
+          "id": "allocate",
+          "prompt": "Eight bikes must cover all reservations. North needs three and Park needs one. Send the remaining bikes to Market.",
+          "rule": {
+            "kind": "allocate",
+            "unit": "Bikes",
+            "budget": 8,
+            "groups": [
+              {
+                "id": "north",
+                "label": "North Dock",
+                "target": 3
+              },
+              {
+                "id": "park",
+                "label": "Park Dock",
+                "target": 1
+              },
+              {
+                "id": "market",
+                "label": "Market Dock",
+                "target": 4
+              }
+            ],
+            "retry": "Check North and Park first. How many bikes are left for Market?",
+            "success": "Three at North, one at Park and four at Market cover all eight reservations."
+          }
+        },
+        {
+          "id": "predict",
+          "prompt": "At midday you count six bikes at Market. Four leave and three are returned. Predict the final count, then run the steps to check.",
+          "rule": {
+            "kind": "predict",
+            "unit": "Bike Count",
+            "start": 6,
+            "steps": [
+              {
+                "label": "Four bikes leave",
+                "change": -4
+              },
+              {
+                "label": "Three bikes return",
+                "change": 3
+              }
+            ],
+            "options": [
+              5,
+              7,
+              9
+            ],
+            "retry": "Remember to subtract the bikes that left and add the ones that returned.",
+            "success": "Five bikes are at Market. The count changed when people took or returned bikes. A reservation alone would leave the count at the dock unchanged."
+          }
+        }
+      ]
+    }
+  ]
+}

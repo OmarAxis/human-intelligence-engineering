@@ -1,0 +1,142 @@
+{
+  "title": {
+    "en": "Bike-Share Dispatcher: Balancing Docks",
+    "ar": "موزع الدراجات: تحقيق التوازن بين الأرصفة"
+  },
+  "objective": {
+    "en": "Analyze bike movements to forecast dock needs and ensure every reservation is met.",
+    "ar": "تحليل حركة الدراجات للتنبؤ باحتياجات الأرصفة وضمان تلبية جميع الحجوزات."
+  },
+  "sort": {
+    "prompt": {
+      "en": "Sort the following notes into 'Measured Observation' (what you saw) or 'Forecast' (what is expected). Note: Time and source matter; a count at 08:00 is an observation, while expecting a rush after school is a forecast.",
+      "ar": "صنف الملاحظات التالية إلى 'ملاحظة مقاسة' (ما رأيته) أو 'توقع' (ما هو متوقع). ملاحظة: الوقت والمصدر مهمان؛ فالعد عند الساعة 08:00 ملاحظة، بينما توقع ازدحام بعد المدرسة هو توقع."
+    },
+    "groups": [
+      {
+        "id": "observed",
+        "label": {
+          "en": "Measured Observation",
+          "ar": "ملاحظة مقاسة"
+        }
+      },
+      {
+        "id": "forecast",
+        "label": {
+          "en": "Forecast",
+          "ar": "توقع"
+        }
+      }
+    ],
+    "items": [
+      {
+        "label": {
+          "en": "The counter recorded six bikes at 08:00.",
+          "ar": "سجل العداد ست دراجات عند الساعة 08:00."
+        },
+        "group": "observed"
+      },
+      {
+        "label": {
+          "en": "The team expects a rush after school.",
+          "ar": "يتوقع الفريق ازدحامًا بعد المدرسة."
+        },
+        "group": "forecast"
+      },
+      {
+        "label": {
+          "en": "A worker counted two returns.",
+          "ar": "عد عاملان دراجتين عادت إلى الأرصفة."
+        },
+        "group": "observed"
+      }
+    ],
+    "retry": {
+      "en": "Remember: Observations are facts recorded at a specific time; forecasts are predictions about future events.",
+      "ar": "تذكر: الملاحظات هي حقائق مسجلة في وقت محدد؛ والتوقعات هي تنبؤات حول أحداث مستقبلية."
+    },
+    "success": {
+      "en": "Correct! You distinguished between recorded data (observation) and expected trends (forecast).",
+      "ar": "صحيح! لقد قمت بالتمييز بين البيانات المسجلة (ملاحظة) والاتجاهات المتوقعة (توقع)."
+    }
+  },
+  "allocate": {
+    "prompt": {
+      "en": "Eight bikes must cover all reservations for North, Market, and Park docks. North needs three bikes. Park needs one bike. How many bikes go to the Market dock? Hint: Every single dock's demand must be met.",
+      "ar": "يجب أن تغطي ثمانية دراجات جميع الحجوزات لأرصفة شمال، وسوق، ومنتزه. تحتاج أرصفة شمال إلى ثلاث دراجات. تحتاج أرصفة المنتزه إلى دراجة واحدة. كم عدد الدراجات الموجهة إلى رصيف السوق؟ تلميح: يجب تلبية طلب كل رصيف على حدة."
+    },
+    "unit": {
+      "en": "Bike Allocation",
+      "ar": "توزيع الدراجات"
+    },
+    "budget": 8,
+    "groups": [
+      {
+        "id": "north",
+        "label": {
+          "en": "North Dock",
+          "ar": "رصيف شمال"
+        },
+        "target": 3
+      },
+      {
+        "id": "park",
+        "label": {
+          "en": "Park Dock",
+          "ar": "رصيف المنتزه"
+        },
+        "target": 1
+      },
+      {
+        "id": "market",
+        "label": {
+          "en": "Market Dock",
+          "ar": "رصيف السوق"
+        },
+        "target": 4
+      }
+    ],
+    "retry": {
+      "en": "Check your math: Total bikes (8) minus North (3) and Park (1) leaves the rest for Market.",
+      "ar": "راجع حساباتك: إجمالي الدراجات (8) ناقص شمال (3) ومنتزه (1) يترك الباقي للسوق."
+    },
+    "success": {
+      "en": "Great job! You correctly calculated that 4 bikes are needed for the Market dock to satisfy its specific demand.",
+      "ar": "عمل رائع! لقد حسبت بشكل صحيح أن 4 دراجات مطلوبة لرصيف السوق لتلبية طلبه المحدد."
+    }
+  },
+  "predict": {
+    "prompt": {
+      "en": "Midday Snapshot at Market: Start with six bikes. Four checked-out bikes leave, and three bikes are returned immediately. How many bikes remain? Choices: A) Five, B) Seven, C) Nine.",
+      "ar": "لقطة منتصف النهار في السوق: ابدأ بست دراجات. تخرج أربع دراجات مستأجرة، وتعود ثلاث دراجات فورًا. كم عدد الدراجات المتبقية؟ الخيارات: أ) خمسة، ب) سبعة، ج) تسعة."
+    },
+    "unit": {
+      "en": "Bike Count",
+      "ar": "عدد الدراجات"
+    },
+    "start": 6,
+    "steps": [
+      {
+        "label": {
+          "en": "-4 bikes checked out",
+          "ar": "-4 دراجات تم استئجارها"
+        },"change": -4
+      },
+      {
+        "label": {
+          "en": "+3 bikes returned",
+          "ar": "+3 دراجات عادت"
+        },"change": 3
+      }
+    ],
+    "options": [5, 7, 9],
+    "retry": {
+      "en": "Remember to subtract the bikes that left and add the ones that returned.",
+      "ar": "تذكر طرح الدراجات التي غادرت وإضافة تلك التي عادت."
+    },
+    "success": {
+      "en": "Correct! Actual trips change the count, but reservations are separate; here we only track physical bikes at the dock.",
+      "ar": "صحيح! الرحلات الفعلية تغير العدد، لكن الحجوزات منفصلة؛ هنا نراقب فقط الدراجات المادية في الرصيف."
+    }
+  }
+}

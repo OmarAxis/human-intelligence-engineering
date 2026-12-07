@@ -1,0 +1,422 @@
+[
+  {
+    "age": "5 to 8",
+    "language": "en",
+    "questions": [
+      {
+        "prompt": "Two bags each have a star. Noor says her bag has a star. What would help you find hers?",
+        "choices": [
+          "Both bags match. Ask Noor for one more clue.",
+          "Give her the first bag with a star."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Three friends are waiting. Two go inside. One more friend joins the line. How many are waiting now?",
+        "choices": [
+          "One friend",
+          "Two friends"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Two children sit at one table and four at another. Each needs one brush. How will you share six brushes?",
+        "choices": [
+          "Three brushes at each table",
+          "Two brushes at the first table and four at the other"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-stop-clues-en/1/clues",
+      "ticket-lines-en/1/at-the-gates",
+      "paint-tent-en/1/share-brushes",
+      "fair-stop-signs-en/1/signs"
+    ],
+    "reasons": [
+      "You can practise using a second clue when two things look alike.",
+      "Moving the visitors will help you see who leaves and who joins.",
+      "You can move the brushes until each painter has one.",
+      "You used clues, counted a changing line, and shared the brushes. Try testing which sign helps visitors find water."
+    ]
+  },
+  {
+    "age": "5 to 8",
+    "language": "ar",
+    "questions": [
+      {
+        "prompt": "على كلٍّ من حقيبتين نجمة. تقول نور إنّ على حقيبتها نجمة. ما الذي يساعدك على معرفة حقيبتها؟",
+        "choices": [
+          "الحقيبتان تطابقان الوصف. أطلب من نور علامة أخرى.",
+          "أعطيها أوّل حقيبة عليها نجمة."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "ينتظر ثلاثة أصدقاء. يدخل اثنان، ثمّ ينضمّ صديق واحد إلى الطابور. كم صديقًا ينتظر الآن؟",
+        "choices": [
+          "صديق واحد",
+          "صديقان"
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "عند طاولة طفلان، وعند أخرى أربعة أطفال. يحتاج كلّ طفل إلى فرشاة. كيف توزّع ستّ فُرَش؟",
+        "choices": [
+          "ثلاث فُرَش لكلّ طاولة",
+          "فرشتان للطاولة الأولى وأربع فُرَش للأخرى"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-stop-clues-ar/1/clues",
+      "ticket-lines-ar/1/at-the-gates",
+      "paint-tent-ar/1/share-brushes",
+      "fair-stop-signs-ar/1/signs"
+    ],
+    "reasons": [
+      "في هذا الدرس ستستخدم علامة ثانية لتميّز بين شيئين متشابهين.",
+      "يساعدك تحريك الزوّار على تتبّع من يدخل الطابور ومن يغادره.",
+      "يمكنك نقل الفُرَش حتّى يحصل كلّ رسّام على فرشاة.",
+      "استخدمت الأدلّة وتتبّعت الطابور ووزّعت الفُرَش. جرّب الآن أيّ لافتة تساعد الزوّار على إيجاد الماء."
+    ]
+  },
+  {
+    "age": "9 to 12",
+    "language": "en",
+    "questions": [
+      {
+        "prompt": "A class changes both the light and the water for one plant. How could they test just the light?",
+        "choices": [
+          "Give the plants equal water and different light.",
+          "Give the brighter plant more water again."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Four people are waiting at a stall. Three join and two are served. How many are still waiting?",
+        "choices": [
+          "Five",
+          "Seven"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "The fair team wants every visitor to stay dry if it rains. The covered stall holds fewer visitors. What best fits their goal?",
+        "choices": [
+          "Use the bigger uncovered stall.",
+          "Use the covered stall and admit people in groups."
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-evidence/1/explore",
+      "fair-systems/1/explore",
+      "fair-decision/1/explore",
+      "fair-innovation/1/explore"
+    ],
+    "reasons": [
+      "This lesson lets you change one thing at a time to find out what caused a difference.",
+      "You can practise keeping track of arrivals and departures at a stall.",
+      "This lesson helps you choose a stall by deciding which outcome matters most.",
+      "You separated causes, tracked a queue, and used a goal to choose. Put those ideas together by planning a small trial."
+    ]
+  },
+  {
+    "age": "9 to 12",
+    "language": "ar",
+    "questions": [
+      {
+        "prompt": "غيّر صفّ مقدار الضوء والماء لنبتة في الوقت نفسه. كيف يختبر أثر الضوء وحده؟",
+        "choices": [
+          "نسقي النبتتين بالمقدار نفسه ونغيّر الضوء.",
+          "نسقي النبتة ذات الضوء الأقوى بماء أكثر مرّة أخرى."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "ينتظر أربعة أشخاص عند كشك. انضمّ ثلاثة وخُدم اثنان. كم شخصًا بقي في الطابور؟",
+        "choices": [
+          "خمسة",
+          "سبعة"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "يريد فريق المعرض أن يبقى كلّ زائر جافًّا إذا أمطرت. الكشك المسقوف يتّسع لعدد أقلّ. أيّ اختيار يحقّق الهدف؟",
+        "choices": [
+          "نستخدم الكشك الأكبر المكشوف.",
+          "نستخدم الكشك المسقوف ونُدخل الزوّار على دفعات."
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-evidence-ar/1/explore",
+      "fair-systems-ar/1/explore",
+      "fair-decision-ar/1/explore",
+      "fair-innovation-ar/1/explore"
+    ],
+    "reasons": [
+      "ستغيّر عاملًا واحدًا في كلّ مرّة لتبحث عن سبب اختلاف النتيجة.",
+      "ستتدرّب على حساب من ينضمّ إلى طابور الكشك ومن يغادره.",
+      "ستختار كشكًا بعد تحديد النتيجة الأهمّ لك.",
+      "فصلت بين الأسباب وتتبّعت طابورًا واخترت بناءً على هدف. اجمع هذه الأفكار في تجربة صغيرة."
+    ]
+  },
+  {
+    "age": "13 to 15",
+    "language": "en",
+    "questions": [
+      {
+        "prompt": "Eight of ten visitors found the stage with map A. Twelve of twenty found it with map B. Which map had the higher success rate in these groups?",
+        "choices": [
+          "Map B, because twelve visitors succeeded.",
+          "Map A, because eight out of ten is a larger share."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "At noon nobody is waiting at a desk. The queue is empty again at one. What can you conclude about the hour?",
+        "choices": [
+          "A queue could have formed and cleared in between.",
+          "Nobody had to wait at any point."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "Printing ten extra maps costs five tokens. Each extra map used earns one token. How many must be used to cover the extra cost?",
+        "choices": [
+          "All ten maps",
+          "Five maps"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-teen-evidence-en/1/map-desk",
+      "fair-teen-systems-en/1/map-desk",
+      "fair-teen-decision-en/1/map-desk",
+      "fair-teen-innovation-en/1/map-desk"
+    ],
+    "reasons": [
+      "You can compare maps using the share of visitors who succeeded in each group.",
+      "Tracking arrivals in short intervals reveals waits that an end count can hide.",
+      "The printing lesson lets you weigh the value of extra copies against the cost of unused ones.",
+      "You compared rates, spotted a hidden wait, and weighed extra costs. Try writing a trial rule before seeing the results."
+    ]
+  },
+  {
+    "age": "13 to 15",
+    "language": "ar",
+    "questions": [
+      {
+        "prompt": "وجد ثمانية من عشرة زوّار المسرح بالخريطة أ، ووجده اثنا عشر من عشرين بالخريطة ب. أيّهما حقّقت نسبة نجاح أعلى في هاتين المجموعتين؟",
+        "choices": [
+          "الخريطة ب، لأنّ اثني عشر زائرًا نجحوا.",
+          "الخريطة أ، لأنّ ثمانية من عشرة نسبة أكبر."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "لم يكن أحد ينتظر عند المكتب ظهرًا، وكان الطابور فارغًا أيضًا في الواحدة. ماذا تستنتج عن تلك الساعة؟",
+        "choices": [
+          "ربّما تكوّن طابور ثمّ انتهى خلال الساعة.",
+          "لم ينتظر أحد في أيّ وقت."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "تكلفة طباعة عشر خرائط إضافية خمس قطع، ولكلّ خريطة إضافية تُستخدم عائد قطعة واحدة. كم خريطة يجب استخدامها لتغطية التكلفة الإضافية؟",
+        "choices": [
+          "الخرائط العشر كلّها",
+          "خمس خرائط"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-teen-evidence-ar/1/map-desk",
+      "fair-teen-systems-ar/1/map-desk",
+      "fair-teen-decision-ar/1/map-desk",
+      "fair-teen-innovation-ar/1/map-desk"
+    ],
+    "reasons": [
+      "ستقارن بين الخرائط بحساب نسبة من نجحوا في كلّ مجموعة.",
+      "يكشف تتبّع الوصول في فترات قصيرة انتظارًا قد تخفيه أعداد نهاية الساعة.",
+      "ستوازن بين فائدة النسخ الإضافية وتكلفة النسخ التي لا تُستخدم.",
+      "قارنت بين النسب ولاحظت انتظارًا خفيًّا ووازنت التكاليف. جرّب كتابة قاعدة للتجربة قبل رؤية النتائج."
+    ]
+  },
+  {
+    "age": "16 to 18",
+    "language": "en",
+    "questions": [
+      {
+        "prompt": "More visitors found the refill station after a sign changed. The later crowd also had more returning visitors. Which comparison better tests the sign?",
+        "choices": [
+          "Compare all of the morning with all of the afternoon.",
+          "Compare the signs with similar mixes of new and returning visitors."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "Check-in can serve eight visitors per minute. The next desk serves five. Six arrive per minute. Where will a queue grow first if both desks start empty?",
+        "choices": [
+          "At the second desk",
+          "At check-in"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "An outdoor plan reaches 100 people in dry weather and 20 in rain. Indoors reaches 60 either way. At what chance of rain do they have equal expected reach?",
+        "choices": [
+          "One quarter",
+          "One half"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-evidence/1/investigate",
+      "fair-systems/1/investigate",
+      "fair-decision/1/investigate",
+      "fair-innovation/1/investigate"
+    ],
+    "reasons": [
+      "This lesson helps you separate the sign’s effect from a change in the crowd.",
+      "Following visitors through two desks shows where a capacity change will help.",
+      "You can work out when a forecast is strong enough to change the preferred plan.",
+      "You handled crowd mix, capacity, and a break-even forecast. Try deciding whether a pilot meets the conditions for expansion."
+    ]
+  },
+  {
+    "age": "16 to 18",
+    "language": "ar",
+    "questions": [
+      {
+        "prompt": "ازداد عدد من وجدوا محطة الماء بعد تغيير اللافتة. وازدادت أيضًا نسبة الزوّار العائدين. أيّ مقارنة تختبر أثر اللافتة بصورة أفضل؟",
+        "choices": [
+          "نقارن كلّ زوّار الصباح بكلّ زوّار المساء.",
+          "نقارن اللافتتين بين مجموعات متقاربة في نسبة الزوّار الجدد والعائدين."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "يستقبل مكتب التسجيل ثمانية زوّار في الدقيقة، ويخدم المكتب التالي خمسة. يصل ستّة في الدقيقة. أين يبدأ تراكم الطابور إذا بدأ المكتبان فارغين؟",
+        "choices": [
+          "عند المكتب الثاني",
+          "عند التسجيل"
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "تصل الخطة الخارجية إلى ١٠٠ شخص في الطقس الجاف وإلى ٢٠ عند المطر. تصل الخطة الداخلية إلى ٦٠ في الحالتين. عند أيّ احتمال للمطر يتساوى العدد المتوقّع؟",
+        "choices": [
+          "الربع",
+          "النصف"
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "fair-senior-evidence-ar/1/investigate",
+      "fair-senior-systems-ar/1/investigate",
+      "fair-senior-decision-ar/1/investigate",
+      "fair-senior-innovation-ar/1/investigate"
+    ],
+    "reasons": [
+      "ستفصل بين أثر اللافتة وأثر تغيّر تركيبة الزوّار.",
+      "سيبيّن لك تتبّع الزوّار بين مكتبين أين تفيد زيادة القدرة على الخدمة.",
+      "ستحسب متى يكفي احتمال المطر لتغيير الخطة المفضّلة.",
+      "حلّلت تركيبة الزوّار والقدرة على الخدمة ونقطة التعادل. جرّب تحديد ما إذا كانت تجربة تستوفي شروط التوسّع."
+    ]
+  },
+  {
+    "age": "University and adult",
+    "language": "en",
+    "questions": [
+      {
+        "prompt": "A training pilot was optional. Participants later finished requests faster than colleagues who opted out. What would strengthen the causal claim?",
+        "choices": [
+          "Randomly assign eligible volunteers to training now or later and compare their results.",
+          "Count more requests from the same self-selected groups."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "A team receives 18 cases per hour and closes 15 per hour. Both rates stay steady for four hours. What happens to the open backlog?",
+        "choices": [
+          "It grows by three cases in total.",
+          "It grows by twelve cases."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "A pilot must improve completion by at least five percentage points and keep median wait under ten minutes. Completion rose by eight points and median wait was twelve minutes. What fits the rule?",
+        "choices": [
+          "Expand because completion exceeded the target.",
+          "Adjust the pilot and retest both conditions."
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "adult-starters-en/1/evidence",
+      "adult-starters-en/1/systems",
+      "adult-starters-en/1/decision",
+      "adult-starters-en/1/innovation"
+    ],
+    "reasons": [
+      "You can practise separating a training effect from who volunteered.",
+      "The backlog case turns arrival and completion rates into a staffing decision.",
+      "You can practise applying a benefit target and a service limit to the same decision.",
+      "You identified selection effects, tracked a backlog, and applied a decision rule. Try designing the next pilot under a resource constraint."
+    ]
+  },
+  {
+    "age": "University and adult",
+    "language": "ar",
+    "questions": [
+      {
+        "prompt": "كانت المشاركة في تدريب تجريبي اختيارية. أنجز المشاركون الطلبات أسرع من زملائهم الذين لم يشاركوا. ما الذي يقوّي الاستنتاج بأنّ التدريب هو السبب؟",
+        "choices": [
+          "نوزّع المتطوّعين المؤهّلين عشوائيًّا بين تدريب فوري وآخر مؤجّل ونقارن النتائج.",
+          "نحسب طلبات أكثر من المجموعتين اللتين اختار أفرادهما المشاركة أو الامتناع."
+        ],
+        "answer": 0
+      },
+      {
+        "prompt": "يتلقّى فريق ١٨ حالة في الساعة ويغلق ١٥ حالة. استمرّ المعدّلان أربع ساعات. ماذا يحدث لعدد الحالات المفتوحة؟",
+        "choices": [
+          "يزداد ثلاث حالات إجمالًا.",
+          "يزداد اثنتي عشرة حالة."
+        ],
+        "answer": 1
+      },
+      {
+        "prompt": "يشترط التوسّع زيادة الإتمام خمس نقاط مئوية على الأقلّ وبقاء وسيط الانتظار دون عشر دقائق. ارتفع الإتمام ثماني نقاط وبلغ وسيط الانتظار اثنتي عشرة دقيقة. ما القرار الموافق للقاعدة؟",
+        "choices": [
+          "نتوسّع لأنّ تحسّن الإتمام تجاوز الهدف.",
+          "نعدّل التجربة ثمّ نختبر الشرطين مجدّدًا."
+        ],
+        "answer": 1
+      }
+    ],
+    "targets": [
+      "adult-starters-ar/1/evidence",
+      "adult-starters-ar/1/systems",
+      "adult-starters-ar/1/decision",
+      "adult-starters-ar/1/innovation"
+    ],
+    "reasons": [
+      "ستتدرّب على الفصل بين أثر التدريب وأثر اختيار المشاركين لأنفسهم.",
+      "ستحوّل معدّلي وصول الحالات وإغلاقها إلى قرار بشأن توزيع العاملين.",
+      "ستطبّق هدفًا للفائدة وحدًّا للخدمة على القرار نفسه.",
+      "ميّزت أثر اختيار المشاركين وتتبّعت التراكم وطبّقت قاعدة قرار. جرّب تصميم تجربة في حدود الموارد المتاحة."
+    ]
+  }
+]

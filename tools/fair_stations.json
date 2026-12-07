@@ -1,0 +1,482 @@
+[
+  {
+    "slug": "clues",
+    "domain": "Thinking Sciences",
+    "title": {
+      "en": "Whose bag is this?",
+      "ar": "لِمَن هذه الحقيبة؟"
+    },
+    "rounds": [
+      {
+        "prompt": {
+          "en": "Mina lost a bag with two stars. Open both pockets and look at the badges. Which bag matches her clue?",
+          "ar": "فَقَدَتْ مينا حَقيبَةً عَلَيْها نَجْمَتان. اِفْتَحِ الْجَيْبَيْنِ وَانْظُرْ إِلى الشّارَتَيْن. أَيُّ حَقيبَةٍ تُطابِقُ وَصْفَها؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Open the red pocket",
+              "ar": "افتح الجيب الأحمر"
+            },
+            "result": {
+              "en": "The red bag has one star.",
+              "ar": "عَلى الْحَقيبَةِ الْحَمْراءِ نَجْمَةٌ واحِدَة."
+            },
+            "art": "stars",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Open the blue pocket",
+              "ar": "افتح الجيب الأزرق"
+            },
+            "result": {
+              "en": "The blue bag has two stars.",
+              "ar": "عَلى الْحَقيبَةِ الزَّرْقاءِ نَجْمَتان."
+            },
+            "art": "stars",
+            "n": 2
+          }
+        ],
+        "question": {
+          "en": "Which bag matches Mina’s clue?",
+          "ar": "أيّ حقيبة تطابق وصف مينا؟"
+        },
+        "choices": [
+          {
+            "en": "Red bag",
+            "ar": "الحقيبة الحمراء"
+          },
+          {
+            "en": "Blue bag",
+            "ar": "الحقيبة الزرقاء"
+          }
+        ],
+        "answer": 1,
+        "retry": {
+          "en": "Both badges have stars. Mina said two. Count the stars on each badge.",
+          "ar": "عَلى كِلْتا الشّارَتَيْنِ نُجوم. قالَتْ مينا نَجْمَتان. عُدَّ النُّجومَ عَلى كُلِّ شارَة."
+        },
+        "done": {
+          "en": "Two stars match Mina’s clue. Now try a trickier pair of bags.",
+          "ar": "نَجْمَتانِ تُطابِقانِ وَصْفَ مينا. جَرِّبْ الآنَ حَقيبَتَيْنِ أُخْرَيَيْن."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Omar remembers one moon on his bag. Open both pockets. Can this clue tell us which bag is his?",
+          "ar": "يَتَذَكَّرُ عُمَرُ قَمَرًا واحِدًا عَلى حَقيبَتِه. اِفْتَحِ الْجَيْبَيْن. هَلْ يَكْفي هذَا الْوَصْفُ لِنَعْرِفَ حَقيبَتَهُ؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Look in the yellow bag",
+              "ar": "انظر في الحقيبة الصفراء"
+            },
+            "result": {
+              "en": "One moon on the yellow bag.",
+              "ar": "قَمَرٌ واحِدٌ عَلى الْحَقيبَةِ الصَّفْراء."
+            },
+            "art": "moons",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Look in the green bag",
+              "ar": "انظر في الحقيبة الخضراء"
+            },
+            "result": {
+              "en": "One moon on the green bag, too.",
+              "ar": "قَمَرٌ واحِدٌ عَلى الْحَقيبَةِ الْخَضْراءِ أَيْضًا."
+            },
+            "art": "moons",
+            "n": 1
+          }
+        ],
+        "question": {
+          "en": "What should we do?",
+          "ar": "ماذا نفعل؟"
+        },
+        "choices": [
+          {
+            "en": "Ask for another clue",
+            "ar": "نطلب وصفًا آخر"
+          },
+          {
+            "en": "Give him the green bag",
+            "ar": "نعطيه الحقيبة الخضراء"
+          }
+        ],
+        "answer": 0,
+        "retry": {
+          "en": "Look again. Both bags have one moon. What else could Omar tell you?",
+          "ar": "اُنْظُرْ مَرَّةً أُخْرى. عَلى كُلِّ حَقيبَةٍ قَمَرٌ واحِد. ماذا يُمْكِنُ أَنْ يُخْبِرَكَ عُمَرُ أَيْضًا؟"
+        },
+        "done": {
+          "en": "Yes! Both bags fit. Ask Omar what is inside before you hand one over.",
+          "ar": "صَحيح! الْوَصْفُ يُناسِبُ الْحَقيبَتَيْن. اِسْأَلْ عُمَرَ عَمّا بِداخِلِ حَقيبَتِهِ قَبْلَ أَنْ تُعْطِيَهُ إِحْداهُما."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "ramps",
+    "domain": "Fundamental Sciences",
+    "title": {
+      "en": "How far will the ball roll?",
+      "ar": "إلى أين ستصل الكرة؟"
+    },
+    "rounds": [
+      {
+        "prompt": {
+          "en": "At the ball booth, let the same ball go from the same mark. Try the smooth track and the felt track. Watch where it stops.",
+          "ar": "في رُكْنِ الْكُراتِ أَطْلِقِ الْكُرَةَ نَفْسَها مِنَ الْعَلامَةِ نَفْسِها. جَرِّبِ الْمَسارَ الأَمْلَسَ وَالْمَسارَ الْمُغَطّى بِالْقُماش. أَيْنَ تَتَوَقَّفُ؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Roll on smooth wood",
+              "ar": "دحرجها على الخشب الأملس"
+            },
+            "result": {
+              "en": "Here the ball rolled four squares on the wood.",
+              "ar": "هُنا قَطَعَتِ الْكُرَةُ أَرْبَعَةَ مُرَبَّعاتٍ عَلى الْخَشَب."
+            },
+            "art": "roll",
+            "n": 4
+          },
+          {
+            "action": {
+              "en": "Roll on felt",
+              "ar": "دحرجها على القماش"
+            },
+            "result": {
+              "en": "Here the ball rolled two squares on the felt.",
+              "ar": "هُنا قَطَعَتِ الْكُرَةُ مُرَبَّعَيْنِ عَلى الْقُماش."
+            },
+            "art": "roll",
+            "n": 2
+          }
+        ],
+        "question": {
+          "en": "Which run went farther?",
+          "ar": "في أيّ محاولة قطعت الكرة مسافة أطول؟"
+        },
+        "choices": [
+          {
+            "en": "On wood",
+            "ar": "على الخشب"
+          },
+          {
+            "en": "On felt",
+            "ar": "على القماش"
+          }
+        ],
+        "answer": 0,
+        "retry": {
+          "en": "Start counting at the same line. Which is farther away, four squares or two?",
+          "ar": "اِبْدَأِ الْعَدَّ مِنَ الْخَطِّ نَفْسِه. أَيُّهُما أَبْعَدُ، أَرْبَعَةُ مُرَبَّعاتٍ أَمْ مُرَبَّعان؟"
+        },
+        "done": {
+          "en": "The ball went farther on the wood in our test. Now change the starting height.",
+          "ar": "في تَجْرِبَتِنا قَطَعَتِ الْكُرَةُ مَسافَةً أَطْوَلَ عَلى الْخَشَب. غَيِّرِ الآنَ ارْتِفاعَ نُقْطَةِ الْبِدايَة."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Keep the wooden track. Let the same ball go from a low mark, then from a high mark. Try both. Which start reaches the bell at square five?",
+          "ar": "اِحْتَفِظْ بِالْمَسارِ الْخَشَبِيّ. أَطْلِقِ الْكُرَةَ نَفْسَها مِنْ عَلامَةٍ مُنْخَفِضَةٍ وَمِنْ عَلامَةٍ مُرْتَفِعَة. أَيُّ بِدايَةٍ تُوصِلُها إِلى الْجَرَسِ عِنْدَ الْمُرَبَّعِ الْخامِس؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Release from low",
+              "ar": "أطلقها من أسفل"
+            },
+            "result": {
+              "en": "From the low mark it stops at square three.",
+              "ar": "مِنَ الْعَلامَةِ الْمُنْخَفِضَةِ تَتَوَقَّفُ عِنْدَ الْمُرَبَّعِ الثّالِث."
+            },
+            "art": "roll",
+            "n": 3
+          },
+          {
+            "action": {
+              "en": "Release from high",
+              "ar": "أطلقها من أعلى"
+            },
+            "result": {
+              "en": "From the high mark it reaches square five. Ring!",
+              "ar": "مِنَ الْعَلامَةِ الْمُرْتَفِعَةِ تَصِلُ إِلى الْمُرَبَّعِ الْخامِس. رَنَّ الْجَرَس!"
+            },
+            "art": "roll",
+            "n": 5
+          }
+        ],
+        "question": {
+          "en": "Where will you release it for the bell?",
+          "ar": "من أين تطلقها لتصل إلى الجرس؟"
+        },
+        "choices": [
+          {
+            "en": "Low mark",
+            "ar": "العلامة المنخفضة"
+          },
+          {
+            "en": "High mark",
+            "ar": "العلامة المرتفعة"
+          }
+        ],
+        "answer": 1,
+        "retry": {
+          "en": "The bell is on five. Compare the two stopping places.",
+          "ar": "الْجَرَسُ عِنْدَ الْمُرَبَّعِ الْخامِس. قارِنْ بَيْنَ مَكانَيِ التَّوَقُّف."
+        },
+        "done": {
+          "en": "From the high mark it reached the bell. You changed one thing and watched what happened.",
+          "ar": "وَصَلَتْ إِلى الْجَرَسِ مِنَ الْعَلامَةِ الْمُرْتَفِعَة. غَيَّرْتَ شَيْئًا واحِدًا وَراقَبْتَ ما حَدَث."
+        }
+      }
+    ]
+  },
+  {
+    "slug": "welcome",
+    "domain": "Human Sciences",
+    "title": {
+      "en": "Make room for both friends",
+      "ar": "مكان يتّسع للصديقين"
+    },
+    "rounds": [
+      {
+        "prompt": {
+          "en": "Lina and Sam want to meet at the fair. Ask each friend what they need. Then pick a meeting spot for both.",
+          "ar": "تُريدُ لينا وَسام أَنْ يَلْتَقِيا في الْمَعْرِض. اِسْأَلْ كُلًّا مِنْهُما عَمّا يَحْتاجُ إِلَيْه. ثُمَّ اخْتَرْ مَكانًا يُناسِبُهُما مَعًا."
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Ask Lina",
+              "ar": "اسأل لينا"
+            },
+            "result": {
+              "en": "Lina says, my feet are tired. I want to sit down.",
+              "ar": "تَقولُ لينا: قَدَمايَ مُتْعَبَتان. أُريدُ أَنْ أَجْلِس."
+            },
+            "art": "seat",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Ask Sam",
+              "ar": "اسأل سام"
+            },
+            "result": {
+              "en": "Sam says, the drums are too loud for me. I want somewhere quiet.",
+              "ar": "يَقولُ سام: صَوْتُ الطُّبولِ عالٍ جِدًّا. أُريدُ مَكانًا هادِئًا."
+            },
+            "art": "quiet",
+            "n": 1
+          }
+        ],
+        "question": {
+          "en": "Which spot works for both?",
+          "ar": "أيّ مكان يناسب الاثنين؟"
+        },
+        "choices": [
+          {
+            "en": "A bench by the drums",
+            "ar": "مقعد بجوار الطبول"
+          },
+          {
+            "en": "A bench in the quiet garden",
+            "ar": "مقعد في الحديقة الهادئة"
+          }
+        ],
+        "answer": 1,
+        "retry": {
+          "en": "Both places have a bench. Remember what Sam said about the drums.",
+          "ar": "في كُلِّ مَكانٍ مَقْعَد. تَذَكَّرْ ما قالَهُ سام عَنِ الطُّبول."
+        },
+        "done": {
+          "en": "The garden has a seat for Lina and quiet for Sam. Ask again when their plans change.",
+          "ar": "في الْحَديقَةِ مَقْعَدٌ لِلينا وَهُدوءٌ لِسام. اِسْأَلْهُما مِنْ جَديدٍ عِنْدَما تَتَغَيَّرُ خُطَّتُهُما."
+        }
+      },
+      {
+        "prompt": {
+          "en": "Now the friends are rested. Ask what each wants to do. Help them make a plan together.",
+          "ar": "اِسْتَراحَ الصَّديقانِ الآن. اِسْأَلْ كُلًّا مِنْهُما عَمّا يُريدُ فِعْلَه. ساعِدْهُما عَلى وَضْعِ خُطَّةٍ مَعًا."
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Hear Lina’s plan",
+              "ar": "اسمع خطّة لينا"
+            },
+            "result": {
+              "en": "Lina says, I want to draw. I am happy to wait my turn.",
+              "ar": "تَقولُ لينا: أُريدُ أَنْ أَرْسُم. وَيُمْكِنُني أَنْ أَنْتَظِرَ دَوْري."
+            },
+            "art": "draw",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Hear Sam’s plan",
+              "ar": "اسمع خطّة سام"
+            },
+            "result": {
+              "en": "Sam says, I want to play ball. Can we do both things?",
+              "ar": "يَقولُ سام: أُريدُ أَنْ أَلْعَبَ بِالْكُرَة. هَلْ يُمْكِنُنا أَنْ نَفْعَلَ الأَمْرَيْن؟"
+            },
+            "art": "ball",
+            "n": 1
+          }
+        ],
+        "question": {
+          "en": "Which plan includes both wishes?",
+          "ar": "أيّ خطّة تحقّق الرغبتين؟"
+        },
+        "choices": [
+          {
+            "en": "Play ball, then draw",
+            "ar": "نلعب بالكرة ثم نرسم"
+          },
+          {
+            "en": "Play ball until closing",
+            "ar": "نلعب بالكرة حتّى الإغلاق"
+          }
+        ],
+        "answer": 0,
+        "retry": {
+          "en": "Sam gets to play ball in both plans. Which plan leaves time for Lina to draw?",
+          "ar": "يَلْعَبُ سام بِالْكُرَةِ في الْخُطَّتَيْن. أَيُّ خُطَّةٍ تَتْرُكُ وَقْتًا لِلينا كَيْ تَرْسُم؟"
+        },
+        "done": {
+          "en": "Both friends get a turn. Next time you plan a game, who could you ask before choosing?",
+          "ar": "صارَ لِكُلٍّ مِنْهُما دَوْر. في الْمَرَّةِ الْقادِمَةِ، مَنْ يُمْكِنُ أَنْ تَسْأَلَ قَبْلَ أَنْ تَخْتارَ لُعْبَةً؟"
+        }
+      }
+    ]
+  },
+  {
+    "slug": "signs",
+    "domain": "Innovation and Futures",
+    "title": {
+      "en": "Build a sign that helps",
+      "ar": "صمّم لافتة تساعد الزوّار"
+    },
+    "rounds": [
+      {
+        "prompt": {
+          "en": "Help visitors find the water tent. Put up each sign in turn. Watch three pretend visitors try it. Which picture helps more of them find water?",
+          "ar": "ساعِدِ الزُّوّارَ في الْوُصولِ إِلى خَيْمَةِ الْماء. جَرِّبْ كُلَّ لافِتَةٍ مَعَ ثَلاثَةِ زُوّارٍ في اللُّعْبَة. أَيُّ صورَةٍ تُساعِدُ عَدَدًا أَكْبَرَ مِنْهُمْ؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Try a star sign",
+              "ar": "جرّب لافتة النجمة"
+            },
+            "result": {
+              "en": "One of three finds the water tent with the star sign.",
+              "ar": "وَصَلَ زائِرٌ واحِدٌ مِنْ ثَلاثَةٍ إِلى خَيْمَةِ الْماءِ بِلافِتَةِ النَّجْمَة."
+            },
+            "art": "sign-star",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Try a cup sign",
+              "ar": "جرّب لافتة الكوب"
+            },
+            "result": {
+              "en": "All three find the water tent with the cup sign.",
+              "ar": "وَصَلَ الزُّوّارُ الثَّلاثَةُ إِلى خَيْمَةِ الْماءِ بِلافِتَةِ الْكوب."
+            },
+            "art": "sign-cup",
+            "n": 3
+          }
+        ],
+        "question": {
+          "en": "Which picture will you keep?",
+          "ar": "أيّ صورة تختار للافتة؟"
+        },
+        "choices": [
+          {
+            "en": "Cup picture",
+            "ar": "صورة الكوب"
+          },
+          {
+            "en": "Star picture",
+            "ar": "صورة النجمة"
+          }
+        ],
+        "answer": 0,
+        "retry": {
+          "en": "Count who found the tent. Which sign helped all three visitors in this game?",
+          "ar": "عُدَّ الَّذينَ وَصَلوا إِلى الْخَيْمَة. أَيُّ لافِتَةٍ ساعَدَتِ الثَّلاثَةَ في هذِهِ اللُّعْبَة؟"
+        },
+        "done": {
+          "en": "Keep the cup. Now a tall box blocks part of the path. Can you improve the sign?",
+          "ar": "اِحْتَفِظْ بِصورَةِ الْكوب. الآنَ يَحْجُبُ صُنْدوقٌ طَويلٌ جُزْءًا مِنَ الْمَمَرّ. هَلْ تَسْتَطيعُ تَحْسينَ اللّافِتَة؟"
+        }
+      },
+      {
+        "prompt": {
+          "en": "Keep the cup picture. Try the sign behind the box, then beside it. Watch three new visitors. Decide where to put the sign for opening day.",
+          "ar": "اِحْتَفِظْ بِصورَةِ الْكوب. جَرِّبِ اللّافِتَةَ خَلْفَ الصُّنْدوقِ ثُمَّ بِجانِبِه. راقِبْ ثَلاثَةَ زُوّارٍ جُدُد. أَيْنَ سَتَضَعُ اللّافِتَةَ يَوْمَ الِافْتِتاح؟"
+        },
+        "cards": [
+          {
+            "action": {
+              "en": "Place behind the box",
+              "ar": "ضعها خلف الصندوق"
+            },
+            "result": {
+              "en": "Behind the box, only one visitor sees the sign and finds the tent.",
+              "ar": "خَلْفَ الصُّنْدوقِ رَأى زائِرٌ واحِدٌ فَقَطِ اللّافِتَةَ وَوَصَلَ إِلى الْخَيْمَة."
+            },
+            "art": "sign-hidden",
+            "n": 1
+          },
+          {
+            "action": {
+              "en": "Place beside the box",
+              "ar": "ضعها بجوار الصندوق"
+            },
+            "result": {
+              "en": "Beside the box, all three see the sign and find the tent.",
+              "ar": "بِجانِبِ الصُّنْدوقِ رَأى الزُّوّارُ الثَّلاثَةُ اللّافِتَةَ وَوَصَلوا إِلى الْخَيْمَة."
+            },
+            "art": "sign-clear",
+            "n": 3
+          }
+        ],
+        "question": {
+          "en": "Where will your opening-day sign go?",
+          "ar": "أين تضع لافتة يوم الافتتاح؟"
+        },
+        "choices": [
+          {
+            "en": "Behind the box",
+            "ar": "خلف الصندوق"
+          },
+          {
+            "en": "Beside the box",
+            "ar": "بجوار الصندوق"
+          }
+        ],
+        "answer": 1,
+        "retry": {
+          "en": "Look at how many visitors reached the water. Where could all three see the cup?",
+          "ar": "اُنْظُرْ إِلى عَدَدِ الزُّوّارِ الَّذينَ وَصَلوا إِلى الْماء. أَيْنَ اسْتَطاعَ الثَّلاثَةُ أَنْ يَرَوْا الْكوب؟"
+        },
+        "done": {
+          "en": "Put the cup sign beside the box. You tested your idea and changed the design. Tell someone what the visitors showed you.",
+          "ar": "ضَعْ لافِتَةَ الْكوبِ بِجانِبِ الصُّنْدوق. جَرَّبْتَ فِكْرَتَكَ وَعَدَّلْتَ التَّصْميم. أَخْبِرْ أَحَدًا بِما تَعَلَّمْتَهُ مِنَ الزُّوّار."
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<unit id="systems.water" version="1.0" subject="Systems Sciences" title="Water in balance">
+  <summary>Explore how things build up, run low, and respond to a decision. Choose either lesson to begin.</summary>
+  <track id="flows" model="flow" level="Introduction" title="Will the tank drain?">
+    <summary>A tap and a drain are both open. Follow the water and find out which one sets the direction.</summary>
+    <read title="An open drain tells half the story">
+      <body>Imagine a tank with 10 litres of water. Someone opens the drain. Before you predict what happens, what else would you want to know?</body>
+      <example>The amount already in the tank is its stock. Water entering and leaving changes that stock. If 3 litres enter while 2 litres leave, the tank gains 1 litre that minute. Starting at 10 litres, it reaches 11.</example>
+      <takeaway>Compare how much enters with how much leaves over the same amount of time.</takeaway>
+    </read>
+    <predict title="Look five minutes ahead" prompt="Start with 10 litres. Each minute 3 litres enter and 2 leave. After five minutes, which amount will the tank hold?" choices="5 litres|10 litres|15 litres" correct="2">
+      <feedback>Each minute adds 1 litre overall. Five minutes add 5 litres, bringing the tank to 15 litres.</feedback>
+      <hint>Work through just the first minute. What is left after adding 3 and taking away 2?</hint>
+    </predict>
+    <experiment title="Try a different flow" prompt="Change either rate, then advance the clock. Can you keep the level steady while water still moves?" />
+    <apply title="From a tank to a queue" prompt="Six people are waiting. Each minute four arrive and three are served. If that continues for five minutes, how many are waiting?" choices="5 people|6 people|11 people" correct="2">
+      <feedback>The queue gains one person per minute. It starts at six, so after five minutes eleven people are waiting.</feedback>
+      <reflection>What plays the part of the tank, the tap and the drain in this queue?</reflection>
+      <example>The waiting people form the stock. Arrivals add to it and service removes people. Counting just the people being served cannot tell us whether the queue is shrinking.</example>
+    </apply>
+  </track>
+  <track id="control" model="pump" level="Deeper challenge" title="When should the pump switch on?">
+    <summary>Design a rule for a pump facing changing demand. Compare a steady supply with feedback control.</summary>
+    <read title="Choose a rule for the pump">
+      <body>An 80-litre tank starts with 40 litres. Demand is 2 litres per minute for three minutes, then 6 for three minutes. That six-minute cycle repeats. Your task is to keep a reserve while limiting pump starts.</body>
+      <example>A constant pump sends 4 litres each minute. Across six minutes it supplies 24 litres. Demand also totals 24 litres, yet the level changes within the cycle. A feedback rule can instead switch the pump according to the current level.</example>
+      <takeaway>A balanced average can hide changes within a cycle. Check the lowest level and the number of pump starts.</takeaway>
+    </read>
+    <predict title="Follow the first cycle" prompt="The tank starts at 40 litres with the constant pump running at 4 litres per minute. Demand is 2 for three minutes, then 6 for three minutes. Where does the level end?" choices="Below 40 litres|Exactly 40 litres|Above 40 litres" correct="1">
+      <feedback>First it gains 6 litres and reaches 46. Then it loses 6 litres and returns to 40. Equal totals still allow a changing level.</feedback>
+      <hint>Calculate the change for each three-minute interval separately, then add the two changes.</hint>
+    </predict>
+    <experiment title="Test a feedback rule" prompt="Compare two pumps on the same 18-minute demand trace. The feedback pump starts at or below your threshold and stops at 60 litres, checked at the start of each minute. While on, it supplies 8 litres per minute." />
+    <apply title="Choose a staffing rule" prompt="A service desk can add a second worker when a queue grows. Which measurement would help you judge both waiting pressure and the cost of switching?" choices="Customers served only|Peak queue and extra-worker starts|Number of desks only" correct="1">
+      <feedback>Peak queue shows the greatest buildup. Counting extra-worker starts gives one measure of the disruption or cost of switching. For actual waiting times you would also need arrival and service records.</feedback>
+      <reflection>Which tank assumption might fail for people waiting? How would you test your staffing rule?</reflection>
+      <example>People can leave a queue before being served. I would record departures as well as arrivals, replay a busy day under both staffing rules, and compare peak queue, waiting times and staff changes.</example>
+    </apply>
+  </track>
+</unit>
