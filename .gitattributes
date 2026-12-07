@@ -7,3 +7,4 @@
 *.wav binary
 *.docx binary
 *.pdf binary
+tests/fixtures/bilingual-model-response.json text eol=lf

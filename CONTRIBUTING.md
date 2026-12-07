@@ -30,3 +30,5 @@ Omit `-DeskOnly` for the full suite. `-InteractiveOnly` exercises curriculum imp
 Open an issue describing the learner, their goal, what happened and what you expected. For a lesson, include its language, age group, learning objective and answer rationale. For a UI change, include a screenshot made with synthetic learning data. Avoid sharing API keys or a personal learning journal.
 
 Create a topic branch and open a pull request. Describe the user-facing change, affected languages and checks you ran. Keep existing pack and lesson IDs stable for saved progress. Use a new edition for revised published material. Contributions should be yours to share under the project's MIT license or clearly identify compatible third-party material and its notices.
+
+Maintainers can follow the [release checklist](docs/releases.md). A [first-use review](docs/first-use-review.md) is available for observing learners.
