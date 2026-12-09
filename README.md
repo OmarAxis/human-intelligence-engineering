@@ -2,11 +2,11 @@
 
 An offline Windows learning desk for people who want to practise reasoning, designing systems and making decisions. Start a lesson in English or Arabic, try an experiment, then come back to the same decision on this PC. No account is required.
 
-[Download the Windows installer](https://github.com/OmarAxis/human-intelligence-engineering/releases/latest/download/Human-Intelligence-Setup.exe) · [Learner guide](docs/learning.md) · [Build from source](CONTRIBUTING.md)
+[Download for Windows from Google Drive (v0.14.0)](https://drive.usercontent.google.com/download?id=19GYHAys7bpmQTgUJKTxyYLMW2JRuRq1Q&export=download&confirm=t) · [Latest GitHub release](https://github.com/OmarAxis/human-intelligence-engineering/releases/latest) · [Learner guide](docs/learning.md) · [Build from source](CONTRIBUTING.md)
 
 ![Learning desk with two illustrated lessons and a saved activity](docs/images/learning-desk.png)
 
-Download the [Arabic user guide (PDF)](docs/guides/Arabic-user-guide.pdf) or its [editable Word edition](docs/guides/Arabic-user-guide.docx). Browse the [screenshot and posting kit](docs/press/README.md) and the [ideas for building on the project](docs/ideas.md).
+Download the [Arabic user guide (PDF)](docs/guides/Arabic-user-guide.pdf) or its [editable Word edition](docs/guides/Arabic-user-guide.docx). See the [English and Arabic lesson collage](docs/press/screenshots/learning-journey-collage.png), the [screenshot and posting kit](docs/press/README.md) and the [ideas for building on the project](docs/ideas.md).
 
 ## Try it
 

@@ -1,6 +1,8 @@
 # Screenshots and posting points
 
-Human Intelligence Engineering 0.14.0 is an open-source learning app for 64-bit Windows. All six PNGs show real reader screens with sample learning progress. Use them individually or as a carousel.
+Human Intelligence Engineering 0.14.0 is an open-source learning app for 64-bit Windows. The six individual PNGs show real reader screens with sample learning progress. Use them individually or as a carousel.
+
+[Download the bilingual collage (PNG)](screenshots/learning-journey-collage.png). It shows the same bike-share lesson in English and Arabic, from choosing the lesson to allocating eight bikes and reviewing the decision.
 
 | Screenshot | Suggested caption |
 | --- | --- |
