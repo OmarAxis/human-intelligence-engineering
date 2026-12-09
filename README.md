@@ -6,6 +6,8 @@ An offline Windows learning desk for people who want to practise reasoning, desi
 
 ![Learning desk with two illustrated lessons and a saved activity](docs/images/learning-desk.png)
 
+Download the [Arabic user guide (PDF)](docs/guides/Arabic-user-guide.pdf) or its [editable Word edition](docs/guides/Arabic-user-guide.docx). Browse the [screenshot and posting kit](docs/press/README.md) and the [ideas for building on the project](docs/ideas.md).
+
 ## Try it
 
 1. Install on a supported Windows 10 or 11 x64 PC and open **Human Intelligence Engineering** from Start.
@@ -30,3 +32,4 @@ The library covers six knowledge fields, with suggested pathways from ages 5 to 
 ## License
 
 Original project code, documentation and original curriculum are available under the [MIT License](LICENSE). The bundled PDF library has its own notices. See [third-party notices and asset provenance](THIRD-PARTY-NOTICES.md).
+
